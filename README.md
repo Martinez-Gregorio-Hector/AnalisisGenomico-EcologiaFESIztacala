@@ -48,4 +48,5 @@ Esta clase tiene como objetivo la enseñanza de los diferentes lenguajes de prog
 
 [practical-stats-med](https://practical-stats-med-r.netlify.app/)
 
+[Terminal en linea](https://webterm.app/en/free-play)
 
